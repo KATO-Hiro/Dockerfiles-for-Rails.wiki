@@ -1,0 +1,24 @@
+# Git
+
+## コマンド一覧
+```
+# レポジトリの初期化
+$ git init
+
+# プロジェクトのファイルをリポジトリに追加
+$ git add -A
+
+# ステージング状況（一時的な状態）を確認
+$ git status
+
+# 変更をリポジトリに反映
+$ git commit -m "Initialize repository"
+
+# コミットメッセージの履歴を参照
+$ git log
+```
+
+## 参考資料
+>[Learn Enough Git to Be Dangerous](https://www.learnenough.com/git-tutorial/getting_started)
+
+>[Pro Git](https://git-scm.com/book/ja/v2)
