@@ -14,8 +14,11 @@ $ git status
 # 変更をリポジトリに反映
 $ git commit -m "Initialize repository"
 
-# コミットメッセージの履歴を参照
+# コミットメッセージの履歴を参照（ある程度長い場合は，qキーで終了）
 $ git log
+
+# 削除前の状態に戻す
+git checkout -f
 ```
 
 ## 参考資料
