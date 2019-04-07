@@ -14,6 +14,8 @@ $ git status
 # 変更をリポジトリに反映
 $ git commit -m "Initialize repository"
 
++ コミットメッセージは，現在形かつ命令形で記述（日本語の場合は体言止め）
+
 # コミットメッセージの履歴を参照（ある程度長い場合は，qキーで終了）
 $ git log
 
