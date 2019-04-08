@@ -34,6 +34,8 @@ $ git checkout master
 # masterブランチにトピックbranchをmerge
 $ git merge branch_name
 
+# リモートブランチに変更を反映
+$ git push
 ```
 
 ## 参考資料
