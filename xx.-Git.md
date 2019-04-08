@@ -21,6 +21,19 @@ $ git log
 
 # 削除前の状態に戻す
 git checkout -f
+
+# ブランチを作成して移動
+$ git checkout -b branch_name
+
+# ブランチ一覧
+$ git branch
+
+# masterブランチに移動
+$ git checkout master
+
+# masterブランチにトピックbranchをmerge
+$ git merge branch_name
+
 ```
 
 ## 参考資料
