@@ -31,15 +31,15 @@
 + 作業用ブランチを作成
 
 ```
-git checkout -b '#数字'
+$ git checkout -b '#数字'
 ```
 
 + 作業完了後に，add，commit，リモートレポジトリにpush
 
 ```
-git add .
-git commit -m "Message. #number." # コミットメッセージに必ずIssue番号を入れる
-git push origin '#number'
+$ git add .
+$ git commit -m "Message. #number." # コミットメッセージに必ずIssue番号を入れる
+$ git push origin '#number'
 ```
 
 + GitHubでプルリクエストを作成
@@ -50,13 +50,11 @@ git push origin '#number'
 + ブランチも適宜削除
 + ローカル環境で，マスターブランチに移動し，リモートレポジトリをpullして最新状況を取得
 
-
 ```
-git checkout master
-git pull origin master
-git branch -d '#number'
+$ git checkout master
+$ git pull origin master
+$ git branch -d '#number'
 ```
-
 
 ### 参考url
 > https://qiita.com/fukubaka0825/items/c7710b4e87d478c8ba3b
