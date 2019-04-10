@@ -51,11 +51,11 @@ git push origin '#number'
 + ローカル環境で，マスターブランチに移動し，リモートレポジトリをpullして最新状況を取得
 
 
-'''
+```
 git checkout master
 git pull origin master
 git branch -d '#number'
-'''
+```
 
 
 ### 参考url
